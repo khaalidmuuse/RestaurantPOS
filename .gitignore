@@ -1,0 +1,32 @@
+# XAMPP / Logs
+*.log
+
+# Environment files
+.env
+
+# Database exports
+*.sql
+
+# Vendor files
+/vendor/
+
+# Node modules
+/node_modules/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+
+# Upload cache
+cache/
+
+# Sensitive config backups
+config.local.php
